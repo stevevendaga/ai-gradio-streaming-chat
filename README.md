@@ -1,4 +1,4 @@
-# Streaming chat with conversation history
+# Streaming AI chat with conversation history
 
 A Gradio callback rebuilds the message list on each turn and streams an accumulating Markdown response.
 
